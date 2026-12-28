@@ -1,0 +1,12 @@
+test_examples_replay (test_audit.TestAudit.test_examples_replay) ... ok
+test_exhaustive_pair_oracle (test_audit.TestAudit.test_exhaustive_pair_oracle) ... ok
+test_invalid_inputs (test_audit.TestAudit.test_invalid_inputs) ... ok
+test_literal_identities_and_limits (test_audit.TestAudit.test_literal_identities_and_limits) ... ok
+test_random_permutations_and_cli (test_audit.TestAudit.test_random_permutations_and_cli) ... ok
+test_special_files (test_audit.TestAudit.test_special_files) ... ok
+test_valid_large_count_is_fail_not_invalid (test_audit.TestAudit.test_valid_large_count_is_fail_not_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.735s
+
+OK

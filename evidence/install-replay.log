@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "a_only_count": {
+      "claim": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    "b_only_count": {
+      "claim": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    "intersection_count": {
+      "claim": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    "symmetric_difference_count": {
+      "claim": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    "union_count": {
+      "claim": 5,
+      "expected": 5,
+      "status": "PASS"
+    }
+  },
+  "identity": "literal Unicode equality",
+  "set_a_count": 3,
+  "set_b_count": 4,
+  "status": "PASS"
+}
+Fresh local install, installed CLI PASS and existing target preserved.

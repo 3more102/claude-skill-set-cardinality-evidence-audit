@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "set_a": ["part-001", "part-002", "part-003"],
+  "set_b": ["part-002", "part-003", "part-004", "part-005"],
+  "claims": {
+    "union_count": 5,
+    "intersection_count": 2,
+    "a_only_count": 1,
+    "b_only_count": 2,
+    "symmetric_difference_count": 3
+  }
+}
